@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>My Tasks</h1>
+
+        <form id="start-form">
+            <p class="hint demo-account">Demo login: <strong>admin</strong> / <strong>Sa123456!</strong></p>
+
+            <label for="username">Username</label>
+            <input id="username" type="text" placeholder="Enter your username" aria-describedby="username-error">
+            <p id="username-error" class="error" role="status"></p>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter your password" aria-describedby="password-rules password-error">
+            <p id="password-error" class="error" role="status"></p>
+            <ul id="password-rules" class="hint">
+                <li>8 or more characters</li>
+                <li>Both uppercase and lowercase letters</li>
+                <li>At least one digit</li>
+                <li>At least one of !@#$%^&amp;*</li>
+            </ul>
+
+            <button type="submit">Log In</button>
+        </form>
+
+        <section id="tasks" hidden>
+            <p class="success" role="status">Login successful.</p>
+            <h2 id="greeting"></h2>
+            <form id="task-form">
+                <label for="task">New task</label>
+                <div class="task-entry">
+                    <input id="task" type="text" placeholder="e.g. Study JavaScript">
+                    <button type="submit">Add</button>
+                </div>
+                <p id="task-error" class="error" role="status"></p>
+            </form>
+
+            <p id="empty-list" class="hint">Add your first task to get started.</p>
+            <ul id="task-list"></ul>
+        </section>
+    </main>
+</body>
+</html>
